@@ -1,0 +1,163 @@
+/*
+Theme Name:  UIkit 3 Theme
+Author: Ваше Имя
+Description: Пользовательская тема WordPress с UIkit 3
+Version: 1.0
+Text Domain: my-uikit-theme
+*/
+/* ==========================================================================
+   ЦВЕТОВАЯ ПАЛИТРА TOKYO NIGHT ДЛЯ UIKIT 3
+   ========================================================================== */
+
+:root {
+    --bg-main: #1a1b26;        /* Глубокий ночной фон сайта */
+    --bg-dark: #16161e;        /* Более темный фон для шапки/подвала */
+    --bg-card: #1f2335;        /* Фон для карточек и сайдбара */
+    --text-main: #a9b1d6;      /* Мягкий светлый текст */
+    --text-bright: #c0caf5;    /* Яркий белый для заголовков */
+    --text-muted: #565f89;     /* Приглушенный текст / мета-данные */
+    --accent-blue: #7aa2f7;    /* Яркий неоновый синий для ссылок и кнопок */
+    --accent-cyan: #7dcfff;    /* Бирюзовый для фокусов и чекбоксов */
+    --accent-magenta: #bb9af7; /* Пурпурный для важных элементов/линий */
+}
+
+/* Общие стили сайта */
+body {
+    background-color: var(--bg-main) !important;
+    color: var(--text-main) !important;
+}
+
+h1, h2, h3, h4, h5, h6, .uk-h1, .uk-h2, .uk-h3, .uk-h4, .uk-card-title {
+    color: var(--text-bright) !important;
+}
+
+a {
+    color: var(--accent-blue) !important;
+    transition: color 0.2s ease-in-out;
+}
+a:hover {
+    color: var(--accent-cyan) !important;
+    text-decoration: none;
+}
+
+/* 1. Стилизация Шапки (Navbar) */
+.uk-navbar-container {
+    background: var(--bg-dark) !important;
+    border-bottom: 1px solid #24283b;
+}
+
+.uk-navbar-nav > li > a {
+    color: var(--text-main) !important;
+}
+
+.uk-navbar-nav > li:hover > a,
+.uk-navbar-nav > li > a:focus,
+.uk-navbar-nav > li.uk-active > a {
+    color: var(--accent-blue) !important;
+}
+
+/* Кнопки поиска и закрытия */
+.uk-navbar-toggle {
+    color: var(--text-main) !important;
+}
+.uk-navbar-toggle:hover {
+    color: var(--accent-cyan) !important;
+}
+
+/* Инпут поиска в шапке */
+.uk-form-blank, .uk-form-blank:focus {
+    color: var(--text-bright) !important;
+}
+
+/* 2. Карточки (Блог, Сайдбар, Виджеты) */
+.uk-card-default {
+    background: var(--bg-card) !important;
+    border: 1px solid #24283b;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+    border-radius: 8px;
+}
+
+.uk-card-body, .widget {
+    color: var(--text-main) !important;
+}
+
+.uk-text-meta, .uk-article-meta {
+    color: var(--text-muted) !important;
+}
+
+/* 3. Кнопки (Primary и Default) */
+.uk-button-primary {
+    background-color: var(--accent-blue) !important;
+    color: #15161e !important; /* Темный текст для контраста на синей кнопке */
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+}
+.uk-button-primary:hover {
+    background-color: var(--accent-cyan) !important;
+}
+
+.uk-button-default {
+    border: 1px solid var(--accent-blue) !important;
+    color: var(--accent-blue) !important;
+    border-radius: 4px;
+    background: transparent;
+}
+.uk-button-default:hover {
+    border-color: var(--accent-cyan) !important;
+    color: var(--accent-cyan) !important;
+    background: rgba(122, 162, 247, 0.05);
+}
+
+/* 4. Формы ввода (В сайдбаре и комментариях) */
+.uk-input, .uk-textarea {
+    background-color: var(--bg-dark) !important;
+    border: 1px solid #24283b !important;
+    color: var(--text-bright) !important;
+    border-radius: 4px;
+}
+.uk-input:focus, .uk-textarea:focus {
+    border-color: var(--accent-blue) !important;
+    box-shadow: 0 0 8px rgba(122, 162, 247, 0.25) !important;
+}
+
+/* Чекбоксы */
+.uk-checkbox:checked {
+    background-color: var(--accent-blue) !important;
+    border-color: var(--accent-blue) !important;
+}
+
+/* 5. Элементы оформления (Линии, маркеры) */
+.uk-heading-line > span::before,
+.uk-heading-line > span::after {
+    border-bottom-color: #24283b !important;
+}
+
+.uk-heading-bullet::before {
+    border-left-color: var(--accent-magenta) !important;
+}
+
+/* Пагинация */
+.uk-pagination > .uk-active > span {
+    color: var(--accent-magenta) !important;
+    font-weight: bold;
+}
+.uk-pagination > * > a {
+    color: var(--text-main);
+}
+.uk-pagination > * > a:hover {
+    color: var(--accent-cyan);
+}
+
+/* 6. Страница Ошибки 404 */
+.uk-text-warning {
+    color: var(--accent-magenta) !important; /* Перекрашиваем иконку предупреждения в пурпурный */
+}
+
+/* 7. Подвал (Footer) */
+.uk-section-secondary {
+    background: var(--bg-dark) !important;
+    border-top: 1px solid #24283b;
+}
+
+/* Интеграция плагина подсветки кода с темой Tokyo Night */
